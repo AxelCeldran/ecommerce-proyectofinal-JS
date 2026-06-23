@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Proyecto ANNA</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>ANNA</h1>
+        <p>Diseño que perdura</p>
+    </header>
+
+    <main>
+
+        <section id="filtros">
+
+            <div class="filtros-categoria">
+
+                <button data-filtro="todos">Todos</button>
+                <button data-filtro="hombre">Hombre</button>
+                <button data-filtro="mujer">Mujer</button>
+                <button data-filtro="negro">Negro</button>
+                <button data-filtro="marron">Marron</button>
+
+            </div>
+
+            <div class="contenedor-ordenar">
+
+                <button id="btn-ordenar">
+                    ☰ Ordenar
+                </button>
+
+                <div id="menu-ordenar">
+
+                    <button data-orden="az">
+                        A-Z
+                    </button>
+
+                    <button data-orden="za">
+                        Z-A
+                    </button>
+
+                    <button data-orden="precio-menor">
+                        Menor precio
+                    </button>
+
+                    <button data-orden="precio-mayor">
+                        Mayor precio
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <div id="contenedor-principal">
+
+            <section id="catalogo">
+                <!-- JS inserta las cards -->
+            </section>
+
+            <aside id="carrito">
+
+                <h2>Carrito</h2>
+
+                <div id="items-carrito">
+                    <!-- JS inserta productos -->
+                </div>
+
+                <div id="resumen-carrito">
+                    <p>Total: $<span id="total">0</span></p>
+
+                    <button id="vaciar-carrito">
+                        Vaciar carrito
+                    </button>
+
+                    <button id="finalizar-compra">
+                        Finalizar compra
+                    </button>
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <h3>ANNA</h3>
+        <p>Proyecto Final JavaScript</p>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="./js/main.js"></script>
+</body>
+</html>

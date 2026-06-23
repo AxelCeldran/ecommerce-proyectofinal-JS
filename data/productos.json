@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nombre": "Atlas",
+    "categoria": "hombre",
+    "precio": 180000,
+    "color": "Negro",
+    "imagen": "./img/atlas-negro.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Orion",
+    "categoria": "hombre",
+    "precio": 170000,
+    "color": "Negro",
+    "imagen": "./img/orion-negro.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Orion",
+    "categoria": "hombre",
+    "precio": 170000,
+    "color": "Marrón",
+    "imagen": "./img/orion-marron.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "Sirius",
+    "categoria": "hombre",
+    "precio": 190000,
+    "color": "Negro",
+    "imagen": "./img/sirius-negro.jpg"
+  },
+  {
+    "id": 5,
+    "nombre": "Astra",
+    "categoria": "mujer",
+    "precio": 165000,
+    "color": "Negro",
+    "imagen": "./img/astra-negro.jpg"
+  },
+  {
+    "id": 6,
+    "nombre": "Lyra",
+    "categoria": "mujer",
+    "precio": 175000,
+    "color": "Negro",
+    "imagen": "./img/lyra-negro.jpg"
+  },
+  {
+    "id": 7,
+    "nombre": "Vega",
+    "categoria": "mujer",
+    "precio": 185000,
+    "color": "Negro",
+    "imagen": "./img/vega-negro.jpg"
+  },
+  {
+    "id": 8,
+    "nombre": "Vega",
+    "categoria": "mujer",
+    "precio": 185000,
+    "color": "Marrón",
+    "imagen": "./img/vega-marron.jpg"
+  }
+]
